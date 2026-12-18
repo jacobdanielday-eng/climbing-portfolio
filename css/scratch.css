@@ -1,0 +1,54 @@
+@font-face {font-display: swap; font-family: Display; src: url('../fonts/f1.ttf'); font-weight: 800;}
+@font-face {font-display: swap; font-family: DM; src: url('../fonts/f2.ttf');}
+@font-face {font-display: swap; font-family: DM; src: url('../fonts/f4.ttf'); font-weight: 700;}
+* {box-sizing: border-box;}
+body {
+  margin: 0;
+  background-color: #f8f6eb;
+  font-family: DM, Arial, sans-serif;
+  color: #142d26;
+  --edge: max(6vw, (100vw - 1200px)/2);
+}
+nav, footer, .jump, .home {display: flex; align-items: center;}
+nav, footer, .jump {
+  gap: 4vw;
+  padding: 24px var(--edge);
+  background-color: #122622;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+}
+.home {margin-right: auto; gap: 10px; font-size: 20px;}
+.home img {width: 38px;}
+footer, .jump {justify-content: space-between;}
+a {color: inherit; text-underline-offset: 4px;}
+nav a, footer a, .jump a {text-decoration: none;}
+a:hover {text-decoration: underline;}
+nav a:last-child, .jump {color: #d4f666;}
+.intro {display: grid; grid-template-columns: 1fr 1fr; align-items: center;}
+.copy {padding: 55px 6vw 60px var(--edge);}
+span, figcaption {font: bold 12px monospace; letter-spacing: 1px; text-transform: uppercase;}
+h1, h2 {font: 800 clamp(82px, 10vw, 155px)/.87 Display, Impact, sans-serif; text-transform: uppercase; margin: 24px 0;}
+h2 {margin: 0; font-size: clamp(32px, 3.4vw, 54px); line-height: 1;}
+p, li {line-height: 1.6; font-size: 18px; margin: 0 0 16px;}
+ol {margin: 0; padding-left: 22px;}
+ul {margin: 12px 0;}
+li::marker {color: #497355; font-weight: bold;}
+figure {position: relative; margin: 0; height: 100%;}
+figure img {position: absolute; width: 100%; height: 100%; object-fit: cover; object-position: 50% 82%;}
+figcaption {position: absolute; bottom: 14px; right: 16px; color: white; background: #122622eb; padding: 7px; font-size: 10px;}
+.action {display: inline-block; margin-top: 12px; background: #d4f666; padding: 15px 22px; border-radius: 6px; font-weight: bold; text-decoration: none;}
+.action:hover {background: #122622; color: white;}
+.chapter {display: grid; grid-template-columns: 31% minmax(0,1fr); gap: 5%; margin: 0 var(--edge); border-bottom: 1px solid #bcc7bc; padding: 64px 0;}
+iframe {display: block; width: 100%; border: 0; margin-bottom: 10px;}
+.film {aspect-ratio: 16/9;}
+.map {height: 700px; background: white;}
+@media (max-width: 760px) {
+  .intro, .chapter {display: block;}
+  .copy, .chapter {padding-block: 36px;}
+  h2 {margin-bottom: 22px;}
+  figure {height: 400px;}
+  .jump {display: grid; grid-template-columns: 1fr 1fr;}
+  .home {font-size: 0; gap: 0;}
+  .map {height: 530px;}
+}
